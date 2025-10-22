@@ -1,2 +1,7 @@
 venv/
 docs_processing_*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
